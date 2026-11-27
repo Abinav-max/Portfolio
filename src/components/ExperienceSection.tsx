@@ -62,10 +62,10 @@ export const ExperienceSection: React.FC = () => {
     <section
       id="experience"
       ref={containerRef}
-      className="relative w-full bg-black text-[#E8DFD8] font-sans selection:bg-[#cbb59d] selection:text-black pt-4 pb-24 px-6 sm:px-12 lg:px-20 overflow-hidden"
+      className="relative w-full bg-black text-[#E8DFD8] font-sans selection:bg-[#1B4332] selection:text-[#F7E7C4] pt-4 pb-24 px-6 sm:px-12 lg:px-20 overflow-hidden"
     >
       {/* Subtle Background Glow */}
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[40rem] h-[40rem] bg-[#D4AF37]/[0.03] rounded-full blur-[150px] pointer-events-none" />
+      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[40rem] h-[40rem] bg-[#1B4332]/[0.05] rounded-full blur-[160px] pointer-events-none" />
 
       <div className="max-w-4xl mx-auto w-full relative z-10">
         
@@ -113,10 +113,10 @@ export const ExperienceSection: React.FC = () => {
           {/* Background Track */}
           <div className="absolute left-[19px] md:left-[140px] top-4 bottom-8 w-[1px] bg-[#8C6D4F]/20" />
           
-          {/* Animated Gold Track */}
+          {/* Animated Gold-to-Emerald Track */}
           <motion.div
             style={{ height: lineHeight }}
-            className="absolute left-[19px] md:left-[140px] top-4 w-[2px] bg-gradient-to-b from-[#D4AF37] via-[#C99E5D] to-[#8C6D4F]/10 shadow-[0_0_10px_#D4AF37] origin-top"
+            className="absolute left-[19px] md:left-[140px] top-4 w-[2px] bg-gradient-to-b from-[#D4AF37] via-[#1B4332] to-[#8C6D4F]/10 shadow-[0_0_10px_#D4AF37] origin-top"
           />
 
           <div className="space-y-12">
@@ -139,7 +139,7 @@ export const ExperienceSection: React.FC = () => {
                 {/* Route Node */}
                 <div className="absolute left-[19px] md:left-[140px] top-1.5 -translate-x-1/2 flex items-center justify-center">
                   <div className="absolute w-6 h-6 rounded-full border border-[#D4AF37]/0 group-hover:border-[#D4AF37]/40 group-hover:scale-150 transition-all duration-700 ease-out" />
-                  <div className="w-2.5 h-2.5 rounded-full bg-[#120F0C] border border-[#8C6D4F] group-hover:bg-[#D4AF37] group-hover:border-[#D4AF37] group-hover:shadow-[0_0_12px_#D4AF37] transition-colors duration-300" />
+                  <div className={`w-2.5 h-2.5 rounded-full ${idx === 0 ? 'bg-[#1B4332] border border-[#52B788] shadow-[0_0_8px_#1B4332]' : 'bg-[#120F0C] border border-[#8C6D4F]'} group-hover:bg-[#D4AF37] group-hover:border-[#D4AF37] group-hover:shadow-[0_0_12px_#D4AF37] transition-colors duration-300`} />
                 </div>
 
                 {/* Content (Right side of track) */}

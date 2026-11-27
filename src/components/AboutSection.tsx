@@ -69,7 +69,7 @@ export const AboutSection: React.FC = () => {
   return (
     <section
       id="about"
-      className="relative w-screen min-h-screen bg-black text-[#E8DFD8] font-sans selection:bg-[#cbb59d] selection:text-black py-24 lg:py-32 px-6 sm:px-12 lg:px-20 overflow-hidden flex items-center"
+      className="relative w-screen min-h-screen bg-black text-[#E8DFD8] font-sans selection:bg-[#1B4332] selection:text-[#F7E7C4] py-24 lg:py-32 px-6 sm:px-12 lg:px-20 overflow-hidden flex items-center"
     >
       {/* ================= BACKGROUND GLOWS & FLOATING PARTICLES ================= */}
       <motion.div
@@ -78,9 +78,9 @@ export const AboutSection: React.FC = () => {
         className="absolute top-1/4 left-1/6 w-[32rem] h-[32rem] bg-[#D4AF37] rounded-full blur-[160px] pointer-events-none"
       />
       <motion.div
-        animate={{ scale: [1.2, 1, 1.2], opacity: [0.05, 0.12, 0.05] }}
+        animate={{ scale: [1.2, 1, 1.2], opacity: [0.06, 0.14, 0.06] }}
         transition={{ duration: 10, repeat: Infinity, ease: 'easeInOut' }}
-        className="absolute bottom-1/6 right-1/4 w-[28rem] h-[28rem] bg-[#8C6D4F] rounded-full blur-[170px] pointer-events-none"
+        className="absolute bottom-1/6 right-1/4 w-[28rem] h-[28rem] bg-[#1B4332] rounded-full blur-[170px] pointer-events-none"
       />
 
       <div className="max-w-7xl mx-auto w-full relative z-10">
@@ -246,7 +246,7 @@ export const AboutSection: React.FC = () => {
                 <motion.div
                   animate={{ x: isCardHovered ? ['-100%', '200%'] : '-100%' }}
                   transition={{ duration: 1.8, repeat: Infinity, ease: 'linear' }}
-                  className="w-1/2 h-full bg-gradient-to-r from-transparent via-[#D4AF37]/30 to-transparent skew-x-12"
+                  className="w-1/2 h-full bg-gradient-to-r from-transparent via-[#1B4332]/45 to-transparent skew-x-12"
                 />
               </div>
 

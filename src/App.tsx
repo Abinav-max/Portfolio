@@ -34,7 +34,7 @@ function App() {
   }, []);
 
   return (
-    <div className="w-full min-h-screen bg-black text-[#E8DFD8] selection:bg-[#cbb59d] selection:text-black">
+    <div className="w-full min-h-screen bg-black text-[#E8DFD8] selection:bg-[#1B4332] selection:text-[#F7E7C4]">
       <HeroSection />
       <AboutSection />
       <ProjectsSection />

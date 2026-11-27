@@ -15,8 +15,10 @@ export const ContactSection: React.FC = () => {
   return (
     <footer
       id="contact"
-      className="relative w-full bg-black text-[#E8DFD8] font-sans selection:bg-[#cbb59d] selection:text-black pt-16 pb-16 px-6 sm:px-12 lg:px-20 overflow-hidden"
+      className="relative w-full bg-black text-[#E8DFD8] font-sans selection:bg-[#1B4332] selection:text-[#F7E7C4] pt-16 pb-16 px-6 sm:px-12 lg:px-20 overflow-hidden"
     >
+      {/* Subtle Ambient Emerald Accent Glow */}
+      <div className="absolute top-1/2 right-1/4 w-[30rem] h-[30rem] bg-[#1B4332]/[0.06] rounded-full blur-[170px] pointer-events-none" />
       <div className="max-w-7xl mx-auto w-full relative z-10">
         
         {/* Split Grid */}
@@ -146,7 +148,7 @@ export const ContactSection: React.FC = () => {
 
             {sent ? (
               <div className="py-16 text-center space-y-4">
-                <div className="inline-flex items-center justify-center w-10 h-10 rounded-full border border-[#D4AF37] text-[#D4AF37] text-sm">
+                <div className="inline-flex items-center justify-center w-10 h-10 rounded-full border border-[#1B4332] bg-[#1B4332]/30 text-[#52B788] text-sm shadow-[0_0_10px_#1B4332]">
                   ✓
                 </div>
                 <h3 className="text-3xl text-white font-normal uppercase" style={{ fontFamily: "'Bebas Neue', sans-serif" }}>

@@ -39,11 +39,11 @@ const navItems = [
 
 export const HeroSection: React.FC = () => {
   return (
-    <section className="relative w-full h-screen overflow-hidden bg-black text-[#E8DFD8] font-sans selection:bg-[#cbb59d] selection:text-black">
+    <section className="relative w-full h-screen overflow-hidden bg-black text-[#E8DFD8] font-sans selection:bg-[#1B4332] selection:text-[#F7E7C4]">
       
       {/* ================= 1. AMBIENT BACKGROUND GLOWS ================= */}
       <div className="absolute top-1/4 left-1/2 -translate-x-1/2 w-[42rem] h-[42rem] bg-[#D4AF37]/[0.08] rounded-full blur-[200px] pointer-events-none" />
-      <div className="absolute bottom-10 left-10 w-[28rem] h-[28rem] bg-[#8C6D4F]/5 rounded-full blur-[160px] pointer-events-none" />
+      <div className="absolute bottom-10 left-10 w-[28rem] h-[28rem] bg-[#1B4332]/[0.08] rounded-full blur-[180px] pointer-events-none" />
 
       {/* ================= 2. SEAMLESS BLENDED CENTER HERO PORTRAIT ================= */}
       <div className="absolute inset-0 flex items-center justify-center pointer-events-none z-0">

@@ -91,11 +91,11 @@ export const CertificationsSection: React.FC = () => {
   return (
     <section
       id="certifications"
-      className="relative w-full bg-black text-[#E8DFD8] font-sans selection:bg-[#cbb59d] selection:text-black pt-12 pb-28 px-6 sm:px-12 lg:px-20 overflow-hidden"
+      className="relative w-full bg-black text-[#E8DFD8] font-sans selection:bg-[#1B4332] selection:text-[#F7E7C4] pt-12 pb-28 px-6 sm:px-12 lg:px-20 overflow-hidden"
     >
       {/* Ambient Radial Glows */}
       <div className="absolute top-1/3 right-1/4 w-[32rem] h-[32rem] bg-[#D4AF37]/5 rounded-full blur-[170px] pointer-events-none" />
-      <div className="absolute bottom-1/4 left-1/4 w-[28rem] h-[28rem] bg-[#8C6D4F]/5 rounded-full blur-[160px] pointer-events-none" />
+      <div className="absolute bottom-1/4 left-1/4 w-[28rem] h-[28rem] bg-[#1B4332]/[0.08] rounded-full blur-[160px] pointer-events-none" />
 
       <div className="max-w-7xl mx-auto w-full relative z-10">
         {/* Eyebrow Header */}
