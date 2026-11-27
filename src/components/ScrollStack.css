@@ -1,0 +1,32 @@
+.scroll-stack-scroller {
+  position: relative;
+  width: 100%;
+}
+
+.scroll-stack-inner {
+  position: relative;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  padding-top: 2vh;
+  padding-bottom: 35vh;
+}
+
+.scroll-stack-card {
+  position: -webkit-sticky !important;
+  position: sticky !important;
+  width: 100%;
+  box-sizing: border-box;
+  transform-origin: top center;
+  will-change: transform, filter, box-shadow;
+  backface-visibility: hidden;
+}
+
+.scroll-stack-card:last-of-type {
+  margin-bottom: 0 !important;
+}
+
+.scroll-stack-end {
+  width: 100%;
+  height: 1px;
+}
