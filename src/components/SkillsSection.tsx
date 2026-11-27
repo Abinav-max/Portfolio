@@ -74,7 +74,7 @@ export const SkillsSection: React.FC = () => {
       <div className="absolute bottom-10 right-1/4 w-[28rem] h-[28rem] bg-[#1B4332]/[0.09] rounded-full blur-[170px] pointer-events-none" />
 
       <div className="max-w-7xl mx-auto w-full relative z-10">
-        
+
         {/* Eyebrow Header */}
         <motion.div
           initial={{ opacity: 0, x: -20 }}
@@ -140,11 +140,10 @@ export const SkillsSection: React.FC = () => {
               {/* Card Meta Header */}
               <div className="flex items-center justify-between mb-4">
                 <span
-                  className={`text-[10px] font-mono tracking-[0.25em] uppercase transition-all ${
-                    block.badge === 'CORE PILLAR'
+                  className={`text-[10px] font-mono tracking-[0.25em] uppercase transition-all ${block.badge === 'CORE PILLAR'
                       ? 'text-[#52B788] px-2.5 py-0.5 rounded-sm bg-[#1B4332]/35 border border-[#1B4332]'
                       : 'text-[#D4AF37] group-hover:text-[#F3DBB3]'
-                  }`}
+                    }`}
                 >
                   {block.badge}
                 </span>
